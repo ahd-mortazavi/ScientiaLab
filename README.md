@@ -7,16 +7,16 @@ that anyone can run, inspect and adapt. The focus is AI integration — connecti
 data, tools and people, especially in finance and investment — alongside the quantitative foundations
 that make those systems trustworthy.
 
-**Live site:** https://ahd-mortazavi.github.io/ScientiaLab/
+**Live site:** https://andrewmore-uk.github.io/ScientiaLab/
 
 ## What's here
 
 | Project | Type | Try it |
 | --- | --- | --- |
-| Position Size & Risk Calculator | Browser tool (JavaScript) | [Open](https://ahd-mortazavi.github.io/ScientiaLab/tools/position-size.html) |
-| Compound Growth & DCA Calculator | Browser tool (JavaScript) | [Open](https://ahd-mortazavi.github.io/ScientiaLab/tools/compound-growth.html) |
-| Backtesting Engine From Scratch | Jupyter notebook | [Colab](https://colab.research.google.com/github/ahd-mortazavi/ScientiaLab/blob/main/backtesting_engine_from_scratch.ipynb) · [GitHub](backtesting_engine_from_scratch.ipynb) |
-| An Illustrative Trend Screener | Jupyter notebook | [Colab](https://colab.research.google.com/github/ahd-mortazavi/ScientiaLab/blob/main/stacked_uptrend_screener.ipynb) · [GitHub](stacked_uptrend_screener.ipynb) |
+| Position Size & Risk Calculator | Browser tool (JavaScript) | [Open](https://andrewmore-uk.github.io/ScientiaLab/tools/position-size.html) |
+| Compound Growth & DCA Calculator | Browser tool (JavaScript) | [Open](https://andrewmore-uk.github.io/ScientiaLab/tools/compound-growth.html) |
+| Backtesting Engine From Scratch | Jupyter notebook | [Colab](https://colab.research.google.com/github/andrewmore-uk/ScientiaLab/blob/main/backtesting_engine_from_scratch.ipynb) · [GitHub](backtesting_engine_from_scratch.ipynb) |
+| An Illustrative Trend Screener | Jupyter notebook | [Colab](https://colab.research.google.com/github/andrewmore-uk/ScientiaLab/blob/main/stacked_uptrend_screener.ipynb) · [GitHub](stacked_uptrend_screener.ipynb) |
 
 ## Coming next
 
